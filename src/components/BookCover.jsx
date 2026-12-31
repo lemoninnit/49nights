@@ -134,6 +134,16 @@ export default function BookCover({ content, isPreview, bypassLock, onOpen }) {
             )}
           </motion.header>
 
+          {isLocked && (
+            <motion.div
+              className="cover-countdown-hero"
+              aria-live="polite"
+              variants={itemVariants}
+            >
+              <span className="countdown-time">{formatCountdown(remainingMs)}</span>
+            </motion.div>
+          )}
+
           {showPeony && (
             <motion.div
               className={`cover-peony ${peonyMissing ? "is-missing-media" : ""}`}
@@ -190,12 +200,6 @@ export default function BookCover({ content, isPreview, bypassLock, onOpen }) {
             )}
           </motion.div>
         </div>
-        {/* Small bottom-right countdown lock */}
-        {isLocked && (
-          <div className="cover-countdown-corner" aria-live="polite">
-            <span className="countdown-time">{formatCountdown(remainingMs)}</span>
-          </div>
-        )}
       </div>
     </motion.section>
   );
