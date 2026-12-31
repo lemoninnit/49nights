@@ -767,10 +767,14 @@ a:focus-visible {
 
 .marquee-slide {
   height: 220px;
-  min-width: 180px;
   flex-shrink: 0;
-  background-color: var(--sky-2);
+  background-color: transparent;
   overflow: hidden;
+}
+
+.marquee-slide.is-missing-media {
+  min-width: 180px;
+  background-color: var(--sky-2);
 }
 
 .marquee-img {
