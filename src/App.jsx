@@ -41,7 +41,8 @@ export default function App() {
 
   const [bypassLock] = useState(() => {
     const params = new URLSearchParams(window.location.search);
-    return params.get("preview") === "1";
+    const path = window.location.pathname.replace(/\/+$/, "").toLowerCase();
+    return params.get("preview") === "1" || path === "/admin";
   });
 
   const audioRef = useRef(null);
