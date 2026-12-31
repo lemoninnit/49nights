@@ -269,6 +269,35 @@ a:focus-visible {
   text-decoration-thickness: 1px;
 }
 
+.cover-locked-msg {
+  margin: 0;
+  padding: 12px 0;
+  font-family: var(--font-body);
+  font-style: italic;
+  font-size: 17px;
+  line-height: 1.4;
+  color: var(--ink-navy);
+}
+
+.cover-countdown-corner {
+  position: absolute;
+  right: calc(14px + env(safe-area-inset-right));
+  bottom: calc(14px + env(safe-area-inset-bottom));
+  z-index: 10;
+  padding: 5px 10px;
+  background-color: var(--paper-light);
+  color: var(--ink-navy);
+  border: 1px solid rgba(22, 32, 58, 0.35);
+}
+
+.countdown-time {
+  font-family: var(--font-body);
+  font-variant-numeric: tabular-nums;
+  font-size: 13px;
+  line-height: 1.2;
+  letter-spacing: 0.03em;
+}
+
 /* --------------------------------------------------------------------------
    Shared Story Layout & Sky Text Contrast
    Light text on sky-1 & sky-2; Navy text on sky-3, sky-4, paper & sky-5

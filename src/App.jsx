@@ -39,6 +39,11 @@ export default function App() {
     return params.get("preview") === "1" || import.meta.env.DEV;
   });
 
+  const [bypassLock] = useState(() => {
+    const params = new URLSearchParams(window.location.search);
+    return params.get("preview") === "1";
+  });
+
   const audioRef = useRef(null);
   const trackIndexRef = useRef(0);
   const wasPlayingBeforeVideoRef = useRef(false);
@@ -290,6 +295,7 @@ export default function App() {
             key="book-cover"
             content={CONTENT}
             isPreview={isPreview}
+            bypassLock={bypassLock}
             onOpen={handleOpenBook}
           />
         ) : (
