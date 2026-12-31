@@ -279,23 +279,21 @@ a:focus-visible {
   color: var(--ink-navy);
 }
 
-.cover-countdown-corner {
-  position: absolute;
-  right: calc(14px + env(safe-area-inset-right));
-  bottom: calc(14px + env(safe-area-inset-bottom));
-  z-index: 10;
-  padding: 5px 10px;
-  background-color: var(--paper-light);
+.cover-countdown-hero {
+  padding: 10px 22px;
+  border-top: 1px solid rgba(22, 32, 58, 0.32);
+  border-bottom: 1px solid rgba(22, 32, 58, 0.32);
   color: var(--ink-navy);
-  border: 1px solid rgba(22, 32, 58, 0.35);
 }
 
 .countdown-time {
-  font-family: var(--font-body);
+  font-family: var(--font-title);
+  font-weight: 400;
+  font-synthesis: none;
   font-variant-numeric: tabular-nums;
-  font-size: 13px;
-  line-height: 1.2;
-  letter-spacing: 0.03em;
+  font-size: clamp(32px, 9.5vw, 42px);
+  line-height: 1.1;
+  letter-spacing: 0.06em;
 }
 
 /* --------------------------------------------------------------------------
